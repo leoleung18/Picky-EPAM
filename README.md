@@ -1,2 +1,2 @@
 # Picky-EPAM
-Picky-EPAM
+Picky-PAM
